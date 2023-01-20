@@ -1,7 +1,7 @@
 ### Ads?
 No, I hate them. NoCab don't serve ads and never will.
 
-### Money? Am i a product?
+### Money? Am I a product?
 I dont make any money. Maybe the future sponsors? But the application does not collect any information. And the website (https://get-nocab.netlify.app/) I use to install the application on your computers also does not collect any information.
 
 ### So what is `get-nocab.netlify.app`?
