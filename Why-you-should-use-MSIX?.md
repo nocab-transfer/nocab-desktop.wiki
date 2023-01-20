@@ -10,13 +10,13 @@ MSIX apps are integrated with the Windows operating system, which means that whe
 #### 1. Automatic Updates
 NoCab Desktop has a module that keeps you to up to date
 
-<img src="https://user-images.githubusercontent.com/47814461/213692490-cc8bb9c8-1c28-4192-ab18-03792b54a074.png" alt="drawing" width="600"/>
-<img src="https://user-images.githubusercontent.com/47814461/213692359-49ffccc1-fc62-4c94-aea3-302c86bcfbc9.png" alt="drawing" width="600"/>
+<img src="https://user-images.githubusercontent.com/47814461/213692490-cc8bb9c8-1c28-4192-ab18-03792b54a074.png" alt="drawing" width="400"/>
+<img src="https://user-images.githubusercontent.com/47814461/213692359-49ffccc1-fc62-4c94-aea3-302c86bcfbc9.png" alt="drawing" width="400"/>
 
 NoCab also offers a tool to switch from protable to msix
 
-<img src="https://user-images.githubusercontent.com/47814461/213693464-6801edcc-c492-45fb-bd4c-ce6e147c5b78.png" alt="drawing" width="600"/>
-<img src="https://user-images.githubusercontent.com/47814461/213693551-75f52d8c-eb56-4a81-ab0d-3f46f3daf153.png" alt="drawing" width="600"/>
+<img src="https://user-images.githubusercontent.com/47814461/213693464-6801edcc-c492-45fb-bd4c-ce6e147c5b78.png" alt="drawing" width="400"/>
+<img src="https://user-images.githubusercontent.com/47814461/213693551-75f52d8c-eb56-4a81-ab0d-3f46f3daf153.png" alt="drawing" width="400"/>
 
 
 #### 2. Context Menu Item
