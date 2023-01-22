@@ -15,4 +15,4 @@ Okey, you are in wrong place to ask that. But no the entire application or websi
 
 ### Beware of risks!
 In the current state of the app, the transmission is not yet encrypted. If you using the application in your home network (or a network you trust) it is ok.
-**But be careful if you are using public networks. We recommend that you *DO NOT TRANSFER SENSITIVE FILES* when using public networks.**
+**But be careful if you are using public networks. I recommend that you *DO NOT TRANSFER SENSITIVE FILES* when using public networks.**
