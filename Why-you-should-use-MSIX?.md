@@ -5,7 +5,7 @@ It is built on top of the Windows app-container technology and is designed to pr
 
 MSIX apps are integrated with the Windows operating system, which means that when they are removed, they also remove their associated files (not downloaded files) and settings, ensuring that no "junk" is left behind on the user's device. This helps to maintain a clean and organized system.
 
-### What NoCab Offers
+### What NoCab Offers With MSIX Package
 
 #### 1. Automatic Updates
 NoCab Desktop has a module that keeps you to up to date
