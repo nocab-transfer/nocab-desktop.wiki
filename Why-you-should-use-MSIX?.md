@@ -1,6 +1,6 @@
 ## MSIX instead of Portable?
 
-MSIX is a modern packaging format for Windows 10 apps. 
+MSIX is a modern packaging format for Windows 10/11 apps. 
 It is built on top of the Windows app-container technology and is designed to provide a more secure, integrated, and efficient user experience.
 
 MSIX apps are integrated with the Windows operating system, which means that when they are removed, they also remove their associated files (not downloaded files) and settings, ensuring that no "junk" is left behind on the user's device. This helps to maintain a clean and organized system.
